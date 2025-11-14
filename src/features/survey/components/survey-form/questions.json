@@ -1,0 +1,77 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "text": "Rango de edad",
+            "type": "single-choice",
+            "options": [
+                "Menor a 20 años",
+                "De 20 a 40 años",
+                "De 40 a 60 años",
+                "Mayor a 60 años"
+            ]
+        },
+        {
+            "id": 2,
+            "text": "Profesión",
+            "type": "text",
+            "placeholder": "Ej. Estudiante, Jubilado, etc."
+        },
+        {
+            "id": 3,
+            "text": "Lugar de Procedencia",
+            "type": "text",
+            "placeholder": "Ej. Ciudad, País"
+        },
+        {
+            "id": 4,
+            "text": "¿Cómo se entero de la existencia del museo?",
+            "type": "single-choice",
+            "options": [
+                "Conocidos/Amigos",
+                "Guías turísticas/Oficinas de turismo",
+                "Redes sociales/Publicidad",
+                "Otros"
+            ],
+            "placeholder": "Ej. Google Maps."
+        },
+        {
+            "id": 5,
+            "text": "¿Qué le pareció la experiencia en el museo?",
+            "type": "single-choice",
+            "options": [
+                "Excelente",
+                "Buena",
+                "Regular",
+                "Mala"
+            ]
+        },
+        {
+            "id": 6,
+            "text": "¿Recomendaría el museo a otras personas?",
+            "type": "single-choice",
+            "options": [
+                "Sí",
+                "No"
+            ]
+        },
+        {
+            "id": 7,
+            "text": "¿Ha recibido una visita guiada? Evalue la calidad de la misma.",
+            "type": "single-choice",
+            "options": [
+                "Excelente",
+                "Buena",
+                "Regular",
+                "Mala",
+                "No he recibido una visita guiada"
+            ]
+        },
+        {
+            "id": 8,
+            "text": "Comentarios adicionales",
+            "type": "text-area",
+            "placeholder": "Escriba sus comentarios aquí..."
+        }
+    ]
+}
